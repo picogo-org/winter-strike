@@ -1,0 +1,43 @@
+format: tile
+columns: 32
+rows: 1
+screens:
+  - align: center
+    text: |
+      W I N T E R
+  - align: center
+    text: |
+      S T R I K E
+  - align: center
+    text: |
+      STEALTH FIGHTER MISSION
+  - align: center
+    text: |
+      DESTROY RADAR BEFORE SAMS
+  - align: center
+    text: |
+      ELIMINATE THE COMMAND POST
+  - align: center
+    text: |
+      PRESS A OR START TO LAUNCH
+  - align: center
+    text: |
+      WINTER STRIKE
+  - align: center
+    text: |
+      AIRCRAFT LOST
+  - align: center
+    text: |
+      MISSION COMPLETE
+  - align: center
+    text: |
+      COMMAND POST DESTROYED
+  - align: center
+    text: |
+      STRIKE FAILED
+  - align: center
+    text: |
+      COMMAND POST SURVIVED
+  - align: center
+    text: |
+      PRESS A OR START TO RETRY

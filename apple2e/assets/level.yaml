@@ -1,0 +1,12 @@
+format: spawn-events
+width: 16
+height: 354
+symbols: ABCDRMGP
+map: level.txt
+opening_rows: 14
+# Enemy-kind contract (order matters, keep in sync): entities 'RMGP' spawn
+# kinds 4,5,6,7 in this order (R=4 radar, M=5 SAM, G=6 gun, P=7 plane).
+# draw.asm maps kind-3 to art IDs 1-4 and enemies.asm switches on 4-7.
+entities: RMGP
+row_step: 16
+column_step: 16

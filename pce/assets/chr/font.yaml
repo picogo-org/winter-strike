@@ -1,0 +1,6 @@
+bpp: 1
+target: pce-glyph
+resources:
+  - range: [0, 63]
+    png: press-start-2p
+    first: 32

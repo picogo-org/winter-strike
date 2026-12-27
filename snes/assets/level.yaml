@@ -1,0 +1,7 @@
+format: nibbles
+width: 16
+height: 354
+symbols: ABCDRMGP
+map: level.txt
+opening_rows: 14
+entities: RMGP

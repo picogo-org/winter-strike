@@ -1,0 +1,15 @@
+/picogo/
+/vendor/
+/main.bin
+/winter-strike.pce
+/main.bin.publish.lock
+/.picogo-build-*/
+/snap/
+
+/assets/route.bin
+/assets/messages.bin
+/assets/tile.chr
+/assets/sprite.chr
+/assets/glyph.chr
+/assets/winter.psg
+/assets/bowed-wave.bin

@@ -1,0 +1,12 @@
+/picogo/
+/vendor/
+/main.bin
+/winter-strike.nes
+/main.bin.publish.lock
+/.picogo-build-*/
+
+/assets/route.bin
+/assets/messages.bin
+/assets/winter.chr
+/assets/palette.bin
+/assets/winter.apu

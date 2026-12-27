@@ -1,0 +1,4 @@
+winter.mid: Mutopia edition of Vivaldi's Winter (first movement),
+as credited in README.md. Available under CC BY-SA 3.0:
+https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=351
+https://creativecommons.org/licenses/by-sa/3.0/

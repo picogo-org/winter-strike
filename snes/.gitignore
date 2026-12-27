@@ -1,0 +1,12 @@
+/picogo/
+/winter-strike.sfc
+/vendor/
+/.picogo-build-*/
+
+/assets/route.bin
+/assets/messages.bin
+/assets/background.chr
+/assets/objects.chr
+/assets/palette.bin
+/assets/winter-spc.bin
+/assets/winter-spc-data.bin
