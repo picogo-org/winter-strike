@@ -197,7 +197,7 @@ func artifactPixel(sprite, pen, col, parity int) byte {
 	case 0: // A white, symmetric silhouette with paired HGR pixels.
 		return bit
 	case 5, 6, 7: // Orange projectiles (art IDs 5=shot, 6=bullet, 7=missile in draw.asm):
-		// set artifact colour bit 0x80 with the shifted pixel; keep a dot for single-column shapes.
+		// set artifact color bit 0x80 with the shifted pixel; keep a dot for single-column shapes.
 		if phase == 1 {
 			return bit | 0x80
 		}

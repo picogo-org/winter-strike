@@ -19,7 +19,7 @@ Install [picogo](https://picogo.org) and make sure it is on `PATH`. The build al
 
 > **Fresh clone:** run `tools/build.sh` (or `tools\build.bat`) once first - it generates the gitignored assets under `assets/` (route/messages/AY) and the disk image; there are no prebuilt binaries in a fresh clone. The HGR sprite bitmaps under `assets/` are tracked in the repository, so `go run ./tools` is only needed after editing the sprite drawings.
 
-The build scripts run `picogo tidy` to fetch the [GitHub Apple IIe package](https://github.com/picogo-org/package/tree/979a650057299c8309f3146820e1c1393e78dde7/apple2e) pinned in `picogo.yaml`. Package sync uses Git and network access. Git ignores the installed `picogo/` directory.
+The build scripts run `picogo tidy` to fetch the [GitHub Apple IIe package](https://github.com/picogo-org/package/tree/979a650057299c8309f3146820e1c1393e78dde7/apple2e) pinned in `picogo.yaml`. Package sync uses Git and network access. Git ignores the installed `picogo_pkg/` directory.
 
 ```sh
 ./tools/build.sh

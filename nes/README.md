@@ -20,7 +20,7 @@ Install [picogo](https://picogo.org) and make sure it is on `PATH`. The build sc
 
 > **Fresh clone:** run `tools/build.sh` (or `tools\build.bat`) once first - it generates the gitignored assets under `assets/` (route/messages/CHR/palette/APU) and the ROM; there are no prebuilt binaries in a fresh clone.
 
-The build scripts run `picogo tidy` to sync the [GitHub NES package](https://github.com/picogo-org/package/tree/979a650057299c8309f3146820e1c1393e78dde7/nes) pinned in `picogo.yaml`. Tidy needs Git and network access to fetch the package into the ignored `picogo/` directory. With the package and generated assets already installed, the packer can run directly from local files.
+The build scripts run `picogo tidy` to sync the [GitHub NES package](https://github.com/picogo-org/package/tree/979a650057299c8309f3146820e1c1393e78dde7/nes) pinned in `picogo.yaml`. Tidy needs Git and network access to fetch the package into the ignored `picogo_pkg/` directory. With the package and generated assets already installed, the packer can run directly from local files.
 
 ```sh
 ./tools/build.sh
@@ -51,4 +51,4 @@ The build writes the score to `assets/winter.apu`.
 
 The soundtrack uses the [Mutopia edition](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=351), available under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
-The text glyphs come from Press Start 2P. [SIL Open Font License](assets/OFL.txt)
+The text glyphs come from Press Start 2P. [SIL Open Font License](assets/OFL.txt).

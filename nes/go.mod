@@ -9,10 +9,10 @@ require (
 	toy v0.0.0
 )
 
-replace chip => ./picogo/chip
+replace chip => ./picogo_pkg/chip
 
-replace pro => ./picogo/pro
+replace pro => ./picogo_pkg/pro
 
-replace raw => ./picogo/raw
+replace raw => ./picogo_pkg/raw
 
-replace toy => ./picogo/toy
+replace toy => ./picogo_pkg/toy

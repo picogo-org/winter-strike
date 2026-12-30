@@ -32,7 +32,7 @@ shot_target_bounds:
     CMP #58
     BCS shot_enemies
     ; Boss hitbox (y 39..57, x 102..154) is intentionally forgiving vs the
-    ; drawn art (strips centred x=112/128/144 at y=48 in sprites.asm/draw.asm):
+    ; drawn art (strips centered x=112/128/144 at y=48 in sprites.asm/draw.asm):
     ; grazes on the art edges miss. Bounds literals are kept in sync by
     ; prodemo/tools/check-level.sh (39/58/102/155 in shot_target_bounds).
     LDA $E1

@@ -1,6 +1,5 @@
-/picogo/
+/picogo_pkg/
 /winter-strike.sfc
-/vendor/
 /.picogo-build-*/
 
 /assets/route.bin

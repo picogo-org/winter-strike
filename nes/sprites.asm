@@ -197,15 +197,15 @@ nes_budget_pass:
     ; Horizontal inset by art ID (see sprite_width table below; ids are
     ; A values 0..11: 0=jet, 1..4=enemies, 5=shot, 6=bullet, 7=missile,
     ; 8/9=boss strips, 10/11=hull-pip glyphs):
-    ; - ids 0..4 (<5): full sprites centred on X, plain 8px inset above.
+    ; - ids 0..4 (<5): full sprites centered on X, plain 8px inset above.
     ; - ids 5..7 (<8): single-strip projectiles, +4px (draw_center_small)
-    ;   so the 8px-wide sprite centres on X (they use four pixels of
+    ;   so the 8px-wide sprite centers on X (they use four pixels of
     ;   horizontal inset rather than the full 8px).
     ; - ids 8,9 (<10): boss strips skip the inset correction and fall to
     ;   draw_store_x via BCC below, because their caller passes the
-    ;   strip's left-centre (112/128/144) for the plain 8px inset.
+    ;   strip's left-center (112/128/144) for the plain 8px inset.
     ; - ids 10,11: fall through past the <10 test into draw_center_small,
-    ;   single-strip pip glyphs centred like the projectiles.
+    ;   single-strip pip glyphs centered like the projectiles.
     CPY #5
     BCC draw_store_x
     CPY #8

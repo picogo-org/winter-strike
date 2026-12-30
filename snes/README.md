@@ -19,7 +19,7 @@ Or, you can use other emulators such as Mesen.
 
 Install [picogo](https://picogo.org) and make sure it is on `PATH`. The build scripts generate assets under `assets/` before packing.
 
-The build scripts run `picogo tidy` to fetch the [GitHub SNES package](https://github.com/picogo-org/package/tree/979a650057299c8309f3146820e1c1393e78dde7/snes) pinned in `picogo.yaml`. The build needs a current `picogo` binary, Git and network access for package sync. Git ignores the installed `picogo/` directory and generated assets.
+The build scripts run `picogo tidy` to fetch the [GitHub SNES package](https://github.com/picogo-org/package/tree/979a650057299c8309f3146820e1c1393e78dde7/snes) pinned in `picogo.yaml`. The build needs a current `picogo` binary, Git and network access for package sync. Git ignores the installed `picogo_pkg/` directory and generated assets.
 
 > **Fresh clone:** run `tools/build.sh` (or `tools\build.bat`) once first - it generates the gitignored assets under `assets/` (route/messages/CHR/palette/SPC) and the ROM; there are no prebuilt binaries in a fresh clone.
 
@@ -51,4 +51,4 @@ The build generates `assets/winter-spc-data.bin` with the BRR sample and score. 
 
 The soundtrack uses the [Mutopia edition](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=351), available under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
-The text glyphs come from Press Start 2P. [SIL Open Font License](assets/OFL.txt)
+The text glyphs come from Press Start 2P. [SIL Open Font License](assets/OFL.txt).

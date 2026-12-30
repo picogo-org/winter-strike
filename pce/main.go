@@ -25,7 +25,7 @@ const (
 	bossHull                      = 24
 	bossApproach                  = 176 // Travel units before routeEnd when the boss starts attacking.
 	bossCenterX                   = 128
-	bossY                         = 48 // Sprite-placement Y centre; hitbox and bullet Y derive from it.
+	bossY                         = 48 // Sprite-placement Y center; hitbox and bullet Y derive from it.
 	bossHitHalfW                  = 26 // Hitbox: bossCenterX±26 (102..154).
 	bossHitHalfH                  = 9  // Hitbox: bossY±9 (39..57).
 	bossBulletY                   = bossY + 7

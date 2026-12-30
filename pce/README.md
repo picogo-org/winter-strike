@@ -17,9 +17,9 @@ Install [picogo](https://picogo.org) and make sure it is on `PATH`. The build sc
 
 > **Fresh clone:** run `tools/build.sh` (or `tools\build.bat`) once first - it generates the gitignored assets under `assets/` (route/messages/CHR/PSG) and the ROM; there are no prebuilt binaries in a fresh clone.
 
-The build scripts run `picogo tidy` to fetch the [GitHub PC Engine package](https://github.com/picogo-org/package/tree/979a650057299c8309f3146820e1c1393e78dde7/pce) pinned in `picogo.yaml`. The build needs a current `picogo` binary, Git and network access for package sync. Git ignores the installed `picogo/` directory and generated assets.
+The build scripts run `picogo tidy` to fetch the [GitHub PC Engine package](https://github.com/picogo-org/package/tree/979a650057299c8309f3146820e1c1393e78dde7/pce) pinned in `picogo.yaml`. The build needs a current `picogo` binary, Git and network access for package sync. Git ignores the installed `picogo_pkg/` directory and generated assets.
 
-This game uses no memory banking (the whole ROM/code fits one bank); any banking/boot stub is provided by the packer, not needed by the game code.
+This game uses no memory banking (the whole ROM/code fits one bank); any banking/boot stub is provided by the packer and is not needed by the game code.
 
 To build the cartridge image, run:
 
@@ -27,7 +27,7 @@ To build the cartridge image, run:
 ./tools/build.sh
 ```
 
-In Windows Command Prompt, run the batch equivalents.
+In Windows Command Prompt, run the batch-file equivalent.
 
 ```bat
 tools\build.bat
@@ -64,4 +64,4 @@ The build script uses `picogo midi2score --format pce-psg` to produce the score.
 
 The soundtrack uses the [Mutopia edition](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=351), available under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
-The text glyphs come from Press Start 2P. [SIL Open Font License](assets/OFL.txt)
+The text glyphs come from Press Start 2P. [SIL Open Font License](assets/OFL.txt).

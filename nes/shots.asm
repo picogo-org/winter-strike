@@ -33,7 +33,7 @@ shot_target_bounds:
     BCS shot_enemies
     ; Boss hitbox (y 39..57, x 102..154) is intentionally smaller than
     ; the sprite footprint drawn in sprites.asm (three 16px-wide strips
-    ; centred at x=112/128/144, i.e. x 104..159 after the 8px inset, at
+    ; centered at x=112/128/144, i.e. x 104..159 after the 8px inset, at
     ; y=48): shots grazing the art edges miss, giving a forgiving target.
     LDA $E1
     CMP #102
